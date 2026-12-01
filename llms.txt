@@ -1,0 +1,21 @@
+# Quantum Flux Observability
+
+> Sharp short-time shot bounds for distinguishing graph magnetic flux with site preparation, diagonal control and site detection.
+
+## Scientific routes
+
+- [Repository overview](README.md) — principal results, charged controls and learning/reproduction links.
+- [Model](science/model.md) — supplied Hamiltonian pair, gauge equivalence, independent site reports and the time cap.
+- [Shortest-cycle theorem](science/optimality.md) — exact phase-cycling identity, attaining estimator, uniform Dyson converse and detector replacement law.
+- [Integral cycle lattice](science/cycle-lattice.md) — a discrete flux ambiguity left by a rank-full set of triangle observables.
+- [Finite-strength drive](science/finite-strength.md) — sharp examples and the role of path cancellation.
+- [Caged rings](science/caged-rings.md) — exact kick-depth obstruction and an attaining scheme.
+- [Related work](references/RELATED_WORK.md) — inherited path expansions and phase cycling, earlier flux observations and the operational difference.
+
+## Study and reproduce
+
+- [Educational bridge](learning/SZIGETI_BRIDGE.md) — Szigeti et al. v2, shortest paths and time-dependent rephasing, with a worked triangle.
+- [30 milestones](learning/MILESTONES.md) — ordered background and project questions.
+- [Verification](verification/README.md) — executable graph, matrix, pulse and scaling checks with interpretation.
+
+Keep short-time shot complexity distinct from total evolution time. The detector crossover assumes a calibrated, independent uniform replacement channel. The core theorem uses ideal instantaneous diagonal kicks. Finite-strength and kick-budget statements carry their own access conditions.
