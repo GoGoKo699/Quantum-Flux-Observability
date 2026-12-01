@@ -42,10 +42,10 @@ A_D(t)=\frac{(-it)^m}{m!}(P_A+P_B)
 +\frac{(-it)^{m+1}}{(m+1)!}\lambda P_A+O(t^{m+2}).
 ```
 
-The first term is nonzero because $`\operatorname{Im}(\overline{P_B}P_A)\ne0`$. The second term contains the unique drive insertion along that shortest arm. There is no length-$`m+1`$ hop-only path by bipartiteness. The other hypothesis has the same probability as the first with $`\lambda`$ reversed. Their ideal click probabilities are $`\Theta(t^{2m})`$ and their difference has magnitude
+The first term is nonzero because $`\mathrm{Im}(\overline{P_B}P_A)\ne0`$. The second term contains the unique drive insertion along that shortest arm. There is no length-$`m+1`$ hop-only path by bipartiteness. The other hypothesis has the same probability as the first with $`\lambda`$ reversed. Their ideal click probabilities are $`\Theta(t^{2m})`$ and their difference has magnitude
 
 ```math
-\frac{4|\lambda\operatorname{Im}(\overline{P_B}P_A)|}{m!(m+1)!}\,t^{2m+1}+O(t^{2m+2}).
+\frac{4|\lambda\mathrm{Im}(\overline{P_B}P_A)|}{m!(m+1)!}\,t^{2m+1}+O(t^{2m+2}).
 ```
 
 The lower bound on Hellinger distance follows by keeping just this output in the sum. The denominator after rationalization is at most a constant times $`\eta+t^{2m}`$. Combining it with the general converse gives the optimal one-shot order
@@ -78,7 +78,7 @@ O(t)=\frac{i\lambda(\omega+2\omega^2)}6 t^3+O(t^4),\qquad
 E(t)=\frac{\lambda^2(\omega+4\omega^2)}{24}t^4+O(t^5).
 ```
 
-The first coefficient comes from $`HDH`$ and the second from $`HD^2H`$. The click probability is of order $`t^6`$. The contrast $`4\operatorname{Re}(\overline O E)`$ has leading coefficient $`\sqrt3\lambda^3/36`$ at order $`t^7`$. The noisy and noiseless bounds therefore match, giving
+The first coefficient comes from $`HDH`$ and the second from $`HD^2H`$. The click probability is of order $`t^6`$. The contrast $`4\mathrm{Re}(\overline O E)`$ has leading coefficient $`\sqrt3\lambda^3/36`$ at order $`t^7`$. The noisy and noiseless bounds therefore match, giving
 
 ```math
 \kappa_{K_{3,3}}(t,\eta)
@@ -87,7 +87,7 @@ The first coefficient comes from $`HDH`$ and the second from $`HD^2H`$. The clic
 
 Compared with a square, the shortest distinguishing cycle is unchanged, but exact cancellation in the free dynamics increases the bounded-drive shot exponent from six to eight for ideal detection and from ten to fourteen at a fixed positive detector floor.
 
-The argument extends to a square complex Hadamard block of any order $`n`$ as long as one rectangle has nonreal holonomy. Here the block has unit-modulus entries and satisfies $`BB^\dagger=nI`$, so the free relation $`H^2=nI`$ gives the same converse. For achievability, choose the two intermediate vertices of a nonreal rectangle and drive them at $`\lambda`$ and $`2\lambda`$. If the two hopping products are $`Q_1,Q_2`$, the contrast coefficient at order seven is $`\lambda^3\operatorname{Im}(\overline{Q_1}Q_2)/18`$, which is nonzero by the rectangle condition.
+The argument extends to a square complex Hadamard block of any order $`n`$ as long as one rectangle has nonreal holonomy. Here the block has unit-modulus entries and satisfies $`BB^\dagger=nI`$, so the free relation $`H^2=nI`$ gives the same converse. For achievability, choose the two intermediate vertices of a nonreal rectangle and drive them at $`\lambda`$ and $`2\lambda`$. If the two hopping products are $`Q_1,Q_2`$, the contrast coefficient at order seven is $`\lambda^3\mathrm{Im}(\overline{Q_1}Q_2)/18`$, which is nonzero by the rectangle condition.
 
 ## An odd graph can retain the instantaneous-kick exponent
 
