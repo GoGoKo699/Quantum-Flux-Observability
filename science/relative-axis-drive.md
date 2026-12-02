@@ -16,7 +16,7 @@ In both models the optimal number of shots at a fixed error strictly below one h
 Choose opposite peripheral sites `s,v`, and put identity transports on the unique three-hop geodesic `s,L,R,v`, where `L,R` are the bridge endpoints. The two four-hop walks replace one peripheral edge with the other two edges of its triangle. Denote their matrix transports in the tree gauge by `A` for the left detour and `B` for the right. With these orientations the mixed invariant is
 
 ```math
-q=\tfrac12\operatorname{tr}(A^\dagger B)
+q=\tfrac12\mathrm{tr}(A^\dagger B)
 =\cos\alpha\cos\beta+\eta\sin\alpha\sin\beta .
 ```
 
@@ -47,7 +47,7 @@ For one uniform potential on each triangle, the scalar phase of a path crossing 
 Subtract `φ(1/2)`. Then
 
 ```math
-\operatorname{Re}\int_0^1 x(1-x)e^{i\phi(x)}dx
+\mathrm{Re}\int_0^1 x(1-x)e^{i\phi(x)}dx
 \ge \int_0^1 x(1-x)\cos\bigl(\min(2m|x-1/2|,\pi)\bigr)dx.
 ```
 
