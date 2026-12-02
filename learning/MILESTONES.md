@@ -247,3 +247,7 @@ The [Szigeti et al. bridge](SZIGETI_BRIDGE.md) maps the anchor's equations to th
 **Understanding target.** Explain the roles of the shortest distinguishing holonomy, the rise of a probability floor, and the different restrictions from finite drive strength and kick count. Trace each conclusion back to its experimental assumptions.
 
 **Dependencies and connection.** M21, M23, M25, M27 and M29 bring the constructive test, the converse and its scope into one account. [Model](../science/model.md), [optimality](../science/optimality.md), [Szigeti et al. bridge](SZIGETI_BRIDGE.md)
+
+## Extension to matrix-valued hopping
+
+Revisit M19–M21 with Hilbert–Schmidt Gram alignment of short paths in place of scalar endpoint alignment. For M25, compare the one-variable clipped phase with the four-site occupation functional. Derive the tail bound and explain why the two quartic detours can retain a signal when the direct cubic path is dark. [Educational bridge](SZIGETI_BRIDGE.md#matrix-transport-on-two-triangles) · [Derivation](../science/relative-axis-drive.md)

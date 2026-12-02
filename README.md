@@ -23,6 +23,10 @@ The experiment splits a shortest distinguishing cycle into two balanced paths. R
 | What changes with finite-strength drives or fewer control layers? | [Finite-strength control](science/finite-strength.md) · [Caged rings](science/caged-rings.md) |
 | Where do path expansions and phase cycling enter? | [Related work](references/RELATED_WORK.md) |
 
+## Relative axes on two triangles
+
+The [driven SU(2) walk](science/relative-axis-drive.md) extends the site-only experiment to matrix-valued link transport. [Quantum-Holonomy-Readout](https://github.com/GoGoKo699/Quantum-Holonomy-Readout) supplies the fixed-spectrum axis parameter and the eight-hop mixed trace. The walk achieves the clean $`t^{-8}`$ shot law with a charged sitewise drive of rescaled peak $`\pi`$. The exact triangle-common threshold is $`4.398161553\ldots`$. The independent-site optimum is characterized by a convergent algebraic sequence and lies between $`2.6615`$ and $`\pi`$.
+
 ## Learn and reproduce
 
 Start with the [short-time quantum-walk bridge](learning/SZIGETI_BRIDGE.md), then work through the [30 milestones](learning/MILESTONES.md). The [verification guide](verification/README.md) gives the commands and expected outputs for the matrix, scaling and integer-lattice checks. The [reading map](llms.txt) links the primary definitions and proofs.

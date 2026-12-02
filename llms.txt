@@ -10,6 +10,7 @@
 - [Integral cycle lattice](science/cycle-lattice.md) — a discrete flux ambiguity left by a rank-full set of triangle observables.
 - [Finite-strength drive](science/finite-strength.md) — sharp examples and the role of path cancellation.
 - [Caged rings](science/caged-rings.md) — exact kick-depth obstruction and an attaining scheme.
+- [Driven relative-axis readout](science/relative-axis-drive.md) — mixed SU(2) traces, charged control, and the clean reset-shot law.
 - [Related work](references/RELATED_WORK.md) — inherited path expansions and phase cycling, earlier flux observations and the operational difference.
 
 ## Study and reproduce
